@@ -2,3 +2,9 @@
 - Grid https://tailwindcss.com/docs/grid-template-columns
 - Layout https://tailwindcss.com/docs/flex
 - Typography https://tailwindcss.com/docs/font-size
+- List
+  - https://tailwindui.com/components/application-ui/lists/stacked-lists
+  - https://ant.design/components/list/
+- Avatar 
+  - https://tailwindui.com/components/application-ui/elements/avatars
+  - https://tailwindcss.com/docs/border-radius#pills-and-circles
