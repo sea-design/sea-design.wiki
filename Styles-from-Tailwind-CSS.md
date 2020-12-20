@@ -1,0 +1,4 @@
+- Button https://tailwindcss.com/docs/ring-width
+- Grid https://tailwindcss.com/docs/grid-template-columns
+- Layout https://tailwindcss.com/docs/flex
+- Typography https://tailwindcss.com/docs/font-size
