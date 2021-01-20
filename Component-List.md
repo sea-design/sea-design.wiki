@@ -4,7 +4,7 @@
   - [ ] Col
 - [ ] Layout
   - [ ] Header
-  - [ ] Aside
+  - [ ] Sider
   - [ ] Content
   - [ ] Footer
 - [ ] Icon
